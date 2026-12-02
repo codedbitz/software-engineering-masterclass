@@ -1,41 +1,21 @@
-# CodedBitz Software Engineering Masterclass
+# The Masterclass
 
-This folder contains the programme-level documentation for the CodedBitz Software Engineering Masterclass.
+Welcome to the CodedBitz Software Engineering Masterclass.
 
-The programme is designed to help learners progress from foundational coding knowledge to practical, professional software engineering competence through mentorship, deliberate practice and project-based learning.
+This section introduces the programme, its learning philosophy, curriculum, engineering pathways, assessment approach and mentorship experience.
 
-## Documents
+## In this section
 
-| Document | Purpose |
-|---|---|
-| [Programme Overview](overview.md) | Explains the programme's purpose, audience, structure and learning philosophy |
-| [Core Curriculum](curriculum.md) | Defines the common engineering competencies and overall learning framework |
-| [Frontend Engineering Track](frontend-track.md) | Defines the Frontend learning pathway and expected competencies |
-| [Backend Engineering Track](backend-track.md) | Defines the Backend learning pathway and expected competencies |
-| [Assessment Framework](assessment-framework.md) | Explains how learner competence, project work and progression are assessed |
-| [Mentorship Model](mentorship-model.md) | Defines the proposed delivery approach, sessions and mentor responsibilities |
+1. [Programme Overview](overview.md)
+2. [Our Learning Approach](learning-approach.md)
+3. [Curriculum](curriculum.md)
+4. [Frontend Engineering](frontend-engineering.md)
+5. [Backend Engineering](backend-engineering.md)
+6. [Assessment and Progression](assessment-and-progression.md)
+7. [Mentorship](mentorship.md)
 
-## How this programme is organised
+## The learning experience
 
-The programme separates **what learners must learn** from **the projects they use to practise and demonstrate it**.
+The masterclass is centred on practical application. Learners develop engineering knowledge and use it to design, build, test, improve and present software projects.
 
-- The core curriculum defines the engineering competencies.
-- The project catalogue contains shared business/application projects that learners can choose from.
-- Each project will have corresponding Frontend and Backend implementation pathways.
-- Detailed project guides will define the requirements, tasks, acceptance criteria, tests and deliverables for that particular project.
-
-This separation allows the project catalogue to grow without repeatedly changing the core curriculum.
-
-## Status of decisions
-
-This documentation records the current programme direction. Items described as *proposed*, *to be confirmed* or *technology-neutral* are not final decisions.
-
-In particular:
-- React is the intended primary Frontend ecosystem.
-- The Backend language and framework have not yet been formally selected.
-- Subscription prices and package terms have not been finalised.
-- Project examples in the catalogue are illustrative until approved.
-
-## Guiding principle
-
-**A common engineering standard, multiple project pathways and individual learner progression.**
+The programme supports different starting points and encourages steady growth through practice, feedback and demonstrated capability.

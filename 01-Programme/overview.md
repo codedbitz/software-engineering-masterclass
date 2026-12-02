@@ -1,135 +1,77 @@
 # Programme Overview
 
-## 1. Programme identity
+## Turn your interest in technology into the ability to build software.
 
-**Programme:** CodedBitz Software Engineering Masterclass  
-**Positioning:** From foundational coding skills to industry-ready software engineering.
+The CodedBitz Software Engineering Masterclass is a practical learning programme for people who want to understand how software is designed, developed and delivered.
 
-The CodedBitz Software Engineering Masterclass is a practical, mentorship-led programme for people who want to develop the knowledge, judgement and hands-on ability required to build software professionally.
+Learners do more than follow tutorials or reproduce examples. They work through engineering concepts, apply them to meaningful projects and develop the habits needed to build and maintain software.
 
-It is not intended to be a sequence of lectures or tutorials. Learners apply concepts through structured exercises and realistic application projects, receive code reviews and feedback, and demonstrate that they understand the solutions they build.
+## What you will develop
 
-## 2. Programme objectives
+By participating in the masterclass, learners work towards the ability to:
 
-The programme aims to help learners:
+- Understand core software engineering concepts and apply them to practical problems.
+- Design and build responsive user interfaces or backend services.
+- Work with data, APIs and application logic.
+- Use version control and collaborative development workflows.
+- Test, debug and improve software.
+- Explain technical decisions and communicate progress.
+- Take a project from an initial requirement towards a working, demonstrable product.
 
-1. Develop sound programming and software engineering fundamentals.
-2. Understand how software requirements are translated into working applications.
-3. Design, implement, test, debug and improve software.
-4. Use professional development tools and collaborative workflows.
-5. Build and explain practical projects that demonstrate their capabilities.
-6. Develop the confidence to contribute to real software teams and continue learning independently.
+Learning outcomes depend on the learner's chosen pathway, starting experience and demonstrated progress.
 
-## 3. Intended learners
-
-The programme may serve:
-- Beginners who have acquired some basic coding knowledge and need structured guidance.
-- Self-taught developers who want to strengthen their foundations.
-- Junior developers who want to improve their engineering practices.
-- Career changers who are building practical software development skills.
-- Existing developers who want to deepen their Frontend or Backend competence.
-
-An entry assessment and discussion should help determine the appropriate starting point. Learners do not all need to begin at the same level.
-
-## 4. Learning tracks
-
-Learners select a primary track:
+## Choose your engineering pathway
 
 ### Frontend Engineering
-Focuses on building the user-facing parts of applications, including interfaces, browser behaviour, client-side architecture, accessibility, performance and integration with APIs.
+
+Focus on the user-facing side of applications: interfaces, interactions, accessibility, responsiveness and the integration of frontend applications with backend services.
 
 ### Backend Engineering
-Focuses on server-side application development, business logic, data modelling, databases, APIs, authentication, security, reliability and deployment.
 
-### Optional Full-stack integration
-A learner who has developed sufficient competence in both areas may undertake an integration pathway that connects a Frontend application to a Backend service. This is an optional extension, not a prerequisite for completing either primary track.
+Focus on the systems behind applications: programming logic, data modelling, databases, APIs, application architecture, security and reliability.
 
-## 5. Shared project model
+Both pathways work with a shared catalogue of application ideas. A learner building the frontend of an appointment platform and a learner building its backend are working towards the same product concept, while developing different engineering capabilities.
 
-Frontend and Backend learners work from the **same project catalogue**.
+## Learn by building
 
-A project represents one business problem or application. It has:
-- Shared business context and requirements.
-- Shared user roles and workflows where relevant.
-- A Frontend implementation pathway.
-- A Backend implementation pathway.
-- Track-specific tasks, acceptance criteria, tests and deliverables.
+Projects provide a practical setting in which learners connect concepts and develop confidence. The project catalogue is organised into progressive levels, from foundational applications to more complex systems.
 
-For example, an Employee Management application can be implemented by a Frontend learner building the interface and a Backend learner building its API, business rules and data layer.
+Learners are encouraged to select challenges that are appropriate to their experience and to stretch their abilities as they progress.
 
-The two learners work towards corresponding outcomes, even though their technical responsibilities differ.
+## A practical, mentored experience
 
-## 6. Project levels and learner choice
+Learning combines guided instruction, hands-on implementation, independent practice and constructive feedback. Mentorship helps learners understand not only what to build, but why particular engineering approaches are useful.
 
-Projects will be grouped into four broad levels:
+## Progress through demonstrated ability
 
-| Level | General description |
-|---|---|
-| Foundation | Small, focused applications that establish core programming and development skills |
-| Intermediate | Practical applications with multiple features, data persistence and clear business rules |
-| Advanced | Larger applications with multiple workflows, roles, integrations and architectural considerations |
-| Professional | More demanding systems that emphasise production engineering, security, scalability and maintainability |
+Progress is measured through practical work, problem-solving, code quality, testing and the ability to explain a solution. The goal is meaningful skill development—not simply completing lessons.
 
-Learners may express a preference for any project level based on their confidence and interests. A mentor uses the entry assessment to check readiness and may recommend bridging work or a different starting point.
+## What You Need to Participate
 
-Project level is a guide to complexity, not a substitute for assessing the learner's actual competencies.
+To participate fully in the CodedBitz Software Engineering Masterclass, learners are required to have:
 
-## 7. Learning and delivery approach
+- A computer suitable for software development.
+- A reliable internet connection.
+- A personal GitHub account that you can access throughout the programme. ([Create a GitHub account](https://github.com/signup)).
+- A willingness to practise independently and participate actively in project work.
 
-The programme is designed for flexible, mentor-led delivery.
+### GitHub Is Part of the Learning Experience
 
-- One-to-one mentorship can begin with the first learner; a full cohort is not required.
-- Sessions are arranged flexibly between learner and mentor.
-- A standard session is planned for approximately two hours.
-- Learners complete independent work between sessions.
-- Mentors review submissions, explain concepts, challenge assumptions and guide the next steps.
-- Learners progress when they demonstrate the required competencies, not simply because a certain number of weeks have passed.
+GitHub is the primary platform used to organise and manage practical software development activities throughout the programme.
 
-Small groups or cohorts may be introduced as enrolment grows, where learners' levels and project pathways make group delivery practical.
+Learners will use GitHub to:
 
-## 8. GitHub as the learning workspace
+- Access project repositories and learning materials.
+- Store and manage their source code.
+- Track assignments, tasks and project progress.
+- Submit completed work for review.
+- Receive feedback through pull requests and code reviews.
+- Develop practical experience with collaborative software development workflows.
 
-GitHub is the initial primary working environment for programme delivery.
+All learners are required to create and maintain their own GitHub accounts before commencing practical project activities.
 
-The intended workflow is:
-- The programme maintains controlled master project definitions and templates.
-- Each learner receives an individual project repository.
-- Project tasks are represented as GitHub Issues.
-- Learners manage their work using Issues and, where useful, GitHub Projects.
-- Code is submitted through commits and Pull Requests.
-- Mentors review code and provide feedback through Pull Requests and Issues.
-- Automated checks may be introduced through GitHub Actions.
+No prior GitHub experience is required. Git and GitHub fundamentals will be introduced as part of the programme.
 
-Learner administration, enrolment details and subscription records will initially be managed manually outside GitHub. A dedicated administration portal may be considered later.
+## Take the next step
 
-## 9. Evidence of learning
-
-Learners should build a body of evidence, including:
-- Their project repositories and commit history.
-- Completed tasks and accepted Pull Requests.
-- Tests and technical documentation.
-- Demonstrations of working features.
-- Explanations of design and implementation decisions.
-- Mentor feedback and competency assessments.
-
-Completion should reflect demonstrated ability and agreed programme requirements, rather than attendance alone.
-
-## 10. Programme design principles
-
-1. **Competence over attendance:** progression is based on demonstrated ability.
-2. **Practice over passive instruction:** learners spend substantial time building and solving problems.
-3. **Choice with guidance:** learners can express project preferences while mentors advise on readiness.
-4. **Shared standards:** learners are assessed against consistent engineering expectations.
-5. **Flexible pathways:** learners may start at different points and progress at different rates.
-6. **Realistic engineering:** tasks should reflect how software work is planned, implemented, reviewed and delivered.
-7. **Continuous improvement:** curriculum, project guides and delivery practices can be refined as the programme is tested.
-
-## 11. Items still to be finalised
-
-The following should remain open until explicitly agreed:
-- Backend language and framework.
-- Final project catalogue and project-level assignments.
-- Subscription package names, prices, session allowances and policies.
-- Detailed completion and certification requirements.
-- Whether and when to introduce group delivery.
-- Any future learner administration portal.
+Explore our [learning approach](learning-approach.md), [curriculum](curriculum.md), [Frontend Engineering pathway](frontend-engineering.md) and [Backend Engineering pathway](backend-engineering.md) to learn more about the programme.
